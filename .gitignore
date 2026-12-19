@@ -1,0 +1,21 @@
+# Fotos originales sin optimizar: la página usa las de assets/img
+/img/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Imágenes de versiones anteriores que la página ya no usa
+/assets/img/att-login.jpg
+/assets/img/att-web-mapa.jpg
+/assets/img/att-web.jpg
+/assets/img/cora-acceso.jpg
+/assets/img/cora-login.jpg
+/assets/img/cora-ruta-2.jpg
+/assets/img/cora-ruta.jpg
+/assets/img/dia-casa-mapa.jpg
+/assets/img/janis-bn.jpg
+/assets/img/janis-retrato-2.jpg
+/assets/img/logo-attendance.png
+/assets/img/logo-factory.png

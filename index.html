@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Janis Aravena · Full Stack Developer</title>
+  <meta name="description" content="Janis Aravena, Full Stack Developer de Río Bueno, Región de Los Ríos, Chile. Plataformas web y aplicaciones móviles en producción para salud, seguridad y municipios.">
+  <meta property="og:title" content="Janis Aravena · Full Stack Developer">
+  <meta property="og:description" content="Plataformas web y aplicaciones móviles que la gente usa todos los días.">
+  <meta property="og:image" content="assets/img/og.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800;900&family=Instrument+Serif:ital@0;1&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    // Aplicar el idioma guardado antes de pintar, para que no parpadee
+    (function () {
+      var p = new URLSearchParams(location.search).get('lang');
+      var l = p || localStorage.getItem('lang') || 'es';
+      if (l === 'en') document.documentElement.lang = 'en';
+    })();
+  </script>
+</head>
+<body>
+
+<a class="skip" href="#contenido" data-i18n="skip">Ir al contenido</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div>
+
+<!-- ============ BARRA SUPERIOR ============ -->
+<!-- Logo, BN/Color e idioma: capa aparte que se invierte sola sobre fondos claros u oscuros -->
+<div class="top top--blend">
+  <a class="top__logo" href="#inicio" aria-label="Inicio">ja<span>.</span></a>
+  <span aria-hidden="true"></span>
+  <div class="top__right">
+    <button class="mode" aria-pressed="false">
+      <span class="mode__bn" data-i18n="bw">BN</span> / <span class="mode__color">Color</span>
+    </button>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button data-lang="es" aria-pressed="true">ES</button> / <button data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</div>
+<header class="top">
+  <span aria-hidden="true"></span>
+
+  <div class="top__pills">
+    <button class="pill pill--menu" aria-expanded="false" aria-controls="menu">
+      <span class="pill__text" data-i18n="menu">Menú</span><span class="pill__dot" aria-hidden="true"></span>
+    </button>
+    <a class="pill pill--contact" href="#contacto">
+      <span class="pill__text" data-i18n="contact">Contacto</span><span class="pill__circle" aria-hidden="true"><svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
+  </div>
+
+  <span aria-hidden="true"></span>
+</header>
+
+<!-- ============ MENÚ ============ -->
+<div class="menu" id="menu" hidden>
+  <figure class="menu__photo" aria-hidden="true">
+    <img src="assets/img/menu-programando.jpg" alt="">
+  </figure>
+  <div class="menu__panel">
+    <button class="menu__close" type="button" data-i18n="close">Cerrar</button>
+    <nav aria-label="Secciones">
+      <a href="#inicio" data-i18n="m0">inicio</a>
+      <a href="#sobre-mi" data-i18n="m1">sobre mí</a>
+      <a href="#proyectos" data-i18n="m2">proyectos</a>
+      <a href="#servicios" data-i18n="m3">servicios</a>
+      <a href="#trayectoria" data-i18n="m4">trayectoria</a>
+      <a href="#contacto" data-i18n="m5">contacto</a>
+    </nav>
+    <div class="menu__foot">
+      <a href="https://wa.me/56998044476" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.78 14.09c-.24.68-1.42 1.3-1.96 1.35-.5.05-.98.24-3.3-.69-2.79-1.1-4.56-3.96-4.7-4.14-.14-.18-1.12-1.49-1.12-2.85 0-1.35.71-2.02.96-2.29.25-.27.55-.34.73-.34l.53.01c.17 0 .4-.06.62.48.24.56.8 1.94.87 2.08.07.14.12.31.02.49-.09.18-.14.3-.28.46-.14.16-.29.36-.42.48-.14.14-.28.29-.12.57.16.27.72 1.18 1.54 1.91 1.06.94 1.95 1.24 2.23 1.38.28.14.44.12.6-.07.16-.19.69-.8.88-1.08.18-.27.37-.23.62-.14.25.09 1.6.76 1.87.89.28.14.46.21.53.32.07.12.07.66-.17 1.34Z"/></svg>WhatsApp <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <a href="https://www.linkedin.com/in/jaravenae/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>LinkedIn <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <span class="menu__mail"><small>Mail</small><a href="mailto:aravena.dev@gmail.com"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>aravena.dev@gmail.com</a></span>
+    </div>
+  </div>
+</div>
+
+<!-- Cortina negra con el nombre de la sección al cambiar de página -->
+<div class="curtain" aria-hidden="true"><p class="curtain__title"></p></div>
+
+<main id="contenido">
+
+  <div class="view is-active" data-view="inicio">
+<!-- ============ PORTADA ============ -->
+  <section class="intro" id="inicio">
+    <div class="intro__sticky">
+      <div class="intro__photo">
+        <img src="assets/img/janis-retrato.jpg" alt="Janis Aravena" width="1122" height="1402" fetchpriority="high">
+      </div>
+      <h1 class="intro__name" aria-label="Janis Aravena"><span class="intro__name-inner" data-split="chars" aria-hidden="true">janis aravena</span></h1>
+      <div class="intro__row">
+        <div class="intro__id">
+          <p class="intro__tag" data-i18n="role">Full Stack Developer · Web y móvil<br>Río Bueno, Los Ríos, Chile</p>
+          <p class="intro__soc">
+            <a href="https://www.linkedin.com/in/jaravenae/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>LinkedIn <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a href="https://wa.me/56998044476" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.78 14.09c-.24.68-1.42 1.3-1.96 1.35-.5.05-.98.24-3.3-.69-2.79-1.1-4.56-3.96-4.7-4.14-.14-.18-1.12-1.49-1.12-2.85 0-1.35.71-2.02.96-2.29.25-.27.55-.34.73-.34l.53.01c.17 0 .4-.06.62.48.24.56.8 1.94.87 2.08.07.14.12.31.02.49-.09.18-.14.3-.28.46-.14.16-.29.36-.42.48-.14.14-.28.29-.12.57.16.27.72 1.18 1.54 1.91 1.06.94 1.95 1.24 2.23 1.38.28.14.44.12.6-.07.16-.19.69-.8.88-1.08.18-.27.37-.23.62-.14.25.09 1.6.76 1.87.89.28.14.46.21.53.32.07.12.07.66-.17 1.34Z"/></svg>WhatsApp <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </p>
+        </div>
+        <div class="intro__side" aria-hidden="true">
+          <p><span data-i18n="portfolio">Portafolio</span><br><span class="year">2026</span></p>
+          <p class="intro__scroll"><span data-i18n="scroll_w">Desliza</span> <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></p>
+        </div>
+      </div>
+      <!-- Forma oscura con borde rojo que sube al bajar (como angelluiscreator.com) -->
+      <div class="intro__mound" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ============ MANIFIESTO ============ -->
+  <section class="manifesto">
+    <div class="manifesto__sticky">
+      <p class="manifesto__text" data-words data-i18n="manifesto">no solo programo: construyo <em>sistemas</em> que la gente <em>usa</em> todos los días y que hacen que tu operación <em>funcione.</em></p>
+      <span class="manifesto__label">(00) — Janis Aravena</span>
+    </div>
+  </section>
+
+  <!-- ============ CONTACTO ============ -->
+  <section class="contact" id="contacto">
+    <h2 class="contact__big" data-split="words" data-i18n="ct_title">HABLEMOS</h2>
+    <div class="contact__grid">
+      <div class="contact__info reveal">
+        <p class="contact__lead" data-i18n="ct_lead">¿Tienes un proyecto, una idea o un puesto para mí? Cuéntamelo y te respondo hoy mismo.</p>
+        <dl>
+          <div><dt class="label">WhatsApp</dt><dd><a href="https://wa.me/56998044476" target="_blank" rel="noopener">+56 9 9804 4476</a></dd></div>
+          <div><dt class="label">Email</dt><dd><a href="mailto:aravena.dev@gmail.com">aravena.dev@gmail.com</a></dd></div>
+          <div><dt class="label">LinkedIn</dt><dd><a href="https://www.linkedin.com/in/jaravenae/" target="_blank" rel="noopener">in/jaravenae</a></dd></div>
+          <div><dt class="label" data-i18n="ct_base_l">Base</dt><dd data-i18n="ct_base">Río Bueno, Región de Los Ríos, Chile</dd></div>
+          <div><dt class="label" data-i18n="ct_work_l">Trabajo</dt><dd data-i18n="ct_work">Remoto, híbrido o presencial · <a href="assets/cv-janis-aravena.pdf" download>descargar CV</a></dd></div>
+        </dl>
+      </div>
+
+      <form class="form reveal" id="form-wa">
+        <label><span class="label" data-i18n="f_name">Nombre</span><input name="nombre" required autocomplete="name"></label>
+        <label><span class="label" data-i18n="f_company">Empresa</span><input name="empresa" autocomplete="organization"></label>
+        <label><span class="label" data-i18n="f_reason">Motivo</span>
+          <select name="motivo" data-i18n="f_options">
+            <option>Oferta de trabajo</option>
+            <option>Proyecto freelance</option>
+            <option>Otra consulta</option>
+          </select>
+        </label>
+        <label class="form__full"><span class="label" data-i18n="f_msg">Cuéntame tu idea</span><textarea name="mensaje" rows="4" required></textarea></label>
+        <button class="form__send" type="submit">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.910-4.45 9.910-9.91C21.95 6.45 17.5 2 12.04 2Zm5.78 14.09c-.24.68-1.42 1.3-1.96 1.35-.5.05-.98.24-3.3-.69-2.79-1.1-4.56-3.96-4.7-4.14-.14-.18-1.12-1.49-1.12-2.85 0-1.35.71-2.02.96-2.29.25-.27.55-.34.73-.34l.53.01c.17 0 .4-.06.62.48.24.56.8 1.94.87 2.08.07.14.12.31.02.49-.09.18-.14.3-.28.46-.14.16-.29.36-.42.48-.14.14-.28.29-.12.57.16.27.72 1.18 1.54 1.91 1.06.94 1.95 1.24 2.230 1.38.28.14.44.12.6-.07.16-.19.69-.8.88-1.08.18-.27.37-.23.62-.14.25.09 1.6.76 1.87.89.28.14.46.21.53.32.07.12.07.66-.17 1.34Z"/></svg>
+          <span data-i18n="f_send">Enviar por WhatsApp</span>
+          <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+    </div>
+  </section>
+
+    <footer class="footer">
+      <span>© <span class="year">2026</span> Janis Aravena</span>
+      <span data-i18n="ft_mid">Web · Móvil · APIs</span>
+      <a href="#inicio" data-i18n="ft_top">Volver arriba ↑</a>
+    </footer>
+  </div>
+
+  <div class="view" data-view="sobre-mi">
+<!-- ============ SOBRE MÍ ============ -->
+  <section class="section about" id="sobre-mi">
+    <header class="head">
+      <span class="label" data-i18n="ab_label">(01) — Sobre mí</span>
+      <h2 class="big" data-split="words" data-i18n="ab_title">sobre mí</h2>
+    </header>
+    <div class="about__grid">
+      <figure class="about__photo wipe">
+        <img src="assets/img/janis-sobre-mi.jpg" alt="Janis Aravena" loading="lazy">
+        <figcaption class="label" data-i18n="ab_hover">Pasa el mouse · color</figcaption>
+      </figure>
+      <div class="about__text">
+        <p class="about__lead reveal" data-i18n="ab_lead">Me gusta que lo que construyo <em>se use</em>.</p>
+        <p class="reveal" data-i18n="ab1">Trabajo desde la conversación con quien va a usar el sistema hasta que la aplicación está publicada y funcionando: levanto requisitos, diseño las pantallas, programo el servidor y la app, y acompaño a los usuarios después.</p>
+        <p class="reveal" data-i18n="ab2">Mis proyectos más importantes no son de práctica: los usan equipos de salud que recorren la comuna visitando pacientes y guardias de seguridad que registran su jornada. Por eso cuido que todo sea simple, claro y pensado para el celular.</p>
+        <p class="reveal" data-i18n="ab3">Antes de programar estudié en la Escuela de Especialidades de la Fuerza Aérea de Chile, y desde 2021 me formé como desarrolladora en Coding Dojo, Generation Chile, Desafío Latam y Skillnest.</p>
+
+        <dl class="facts reveal" data-i18n="facts">
+          <div><dt>Frontend y móvil</dt><dd>React, React Native, Expo, Next.js, TypeScript, Material UI, Tailwind CSS</dd></div>
+          <div><dt>Backend</dt><dd>Node.js, Express, NestJS, ASP.NET Core (C#), Java, Spring Boot, WebSockets</dd></div>
+          <div><dt>Datos</dt><dd>MongoDB, SQL Server, Firebase, WatermelonDB</dd></div>
+          <div><dt>Nube y publicación</dt><dd>Azure, Docker, GitHub Actions, Google Play Console, TestFlight</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="award award--coke">
+      <figure class="award__photo wipe">
+        <img src="assets/img/coca-cola-premio.jpg" alt="Janis Aravena en la entrada de las oficinas de Coca-Cola, el día que ganó el Proyecto Integrador" loading="lazy">
+      </figure>
+      <div class="award__text reveal">
+        <span class="label" data-i18n="aw_label">Reconocimiento</span>
+        <p class="award__title" data-i18n="aw_title">ganadora del <em>Proyecto Integrador</em> coca-cola</p>
+        <p data-i18n="aw_text">Gané el Proyecto Integrador en las oficinas de Coca-Cola con una plataforma para la Municipalidad de Renca, donde los vecinos de la comuna pueden inscribirse en los cursos gratuitos que ofrece el municipio.</p>
+        <p data-i18n="aw_text2">El código pasó a ser de la municipalidad, por eso no lo muestro aquí.</p>
+      </div>
+    </div>
+
+    <div class="award award--gen">
+      <figure class="award__photo wipe">
+        <img src="assets/img/generation-embajadores.jpg" alt="Janis junto al grupo de embajadores de Generation Chile" loading="lazy">
+      </figure>
+      <div class="award__text reveal">
+        <span class="label" data-i18n="gen_label">Comunidad</span>
+        <p class="award__title" data-i18n="gen_title">embajadora de <em>Generation</em></p>
+        <p data-i18n="gen_text">Como embajadora de Generation Chile comparto mi experiencia y motivo a otras personas a dar el paso hacia la programación, tal como lo di yo.</p>
+      </div>
+    </div>
+
+    <div class="daily">
+      <header class="daily__head">
+        <span class="label" data-i18n="dia_label">En el día a día</span>
+        <p class="daily__title reveal" data-i18n="dia_title">me gusta lo que hago, <em>y se nota</em>.</p>
+      </header>
+      <div class="daily__grid">
+        <figure class="reveal is-wide"><img src="assets/img/dia-oficina-selfie.jpg" alt="Janis sonriendo en su puesto de trabajo" loading="lazy"></figure>
+        <figure class="reveal"><img src="assets/img/dia-factory-oficina.jpg" alt="Janis programando en la oficina de The Factory Gaming" loading="lazy"><figcaption>The Factory Gaming</figcaption></figure>
+        <figure class="reveal"><img src="assets/img/dia-codigo-taza.jpg" alt="Escritorio con código en pantalla" loading="lazy"></figure>
+        <figure class="reveal"><img src="assets/img/dia-cgs-credencial.jpg" alt="Credencial de Janis Aravena, Full Stack Developer de The Factory Gaming, en CGS Santiago" loading="lazy"><figcaption>CGS Santiago</figcaption></figure>
+        <figure class="reveal"><img src="assets/img/dia-oficina-notebook.jpg" alt="Janis programando en su notebook" loading="lazy"></figure>
+        <figure class="reveal is-wide"><img src="assets/img/dia-factory-juegos.jpg" alt="Plataforma de juegos de The Factory Gaming en pantalla" loading="lazy"><figcaption>The Factory Gaming</figcaption></figure>
+        <figure class="reveal"><img src="assets/img/dia-oficina-relax.jpg" alt="Vista de la oficina desde el escritorio de Janis" loading="lazy"></figure>
+        <figure class="reveal"><img src="assets/img/dia-factory-admin.jpg" alt="Panel de administración de juegos de The Factory Gaming" loading="lazy"><figcaption>The Factory Gaming</figcaption></figure>
+        <figure class="reveal"><img src="assets/img/dia-programando.jpg" alt="Janis escribiendo código" loading="lazy"></figure>
+        <figure class="reveal"><img src="assets/img/dia-factory-pantallas.jpg" alt="Pantallas con código y un juego en desarrollo" loading="lazy"><figcaption>The Factory Gaming</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+    <footer class="footer next">
+      <span>© <span class="year">2026</span> Janis Aravena</span>
+      <a class="next__link" href="#proyectos"><span data-i18n="nx">Siguiente</span>: <span data-i18n="m2">proyectos</span> <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </footer>
+  </div>
+
+  <div class="view" data-view="proyectos">
+<!-- ============ PROYECTOS ============ -->
+  <section class="section" id="proyectos">
+    <header class="head">
+      <span class="label" data-i18n="p_label">(02) — Proyectos</span>
+      <h2 class="big" data-split="words" data-i18n="p_title">proyectos <sup>(02)</sup></h2>
+      <p class="head__lead reveal" data-i18n="p_lead">Software que está <em>funcionando</em>, no solo en una demo.</p>
+    </header>
+
+    <article class="case">
+      <header class="case__head">
+        <div class="case__title reveal">
+          <span class="label" data-i18n="cora_meta">2025 — 2026 · Freelance · Raylex · Hospital del Salvador y Hospital Dr. Sótero del Río</span>
+          <h3>cora</h3>
+        </div>
+        <div class="case__info reveal" style="--d:.08s">
+          <p class="work__lead" data-i18n="cora_lead">Optimiza las rutas de los equipos de atención domiciliaria en salud: quién visita a qué paciente, en qué orden y dónde está cada equipo <em>ahora</em>.</p>
+          <ul class="work__points" data-i18n="cora_points">
+            <li><strong>Mi parte:</strong> diseñé y desarrollé el frontend de la plataforma web y de la aplicación móvil, y publiqué la app en Google Play.</li>
+            <li>En funcionamiento en el Hospital del Salvador y el Hospital Dr. Sótero del Río. La app se entrega instalada en los dispositivos que el proyecto les da a los equipos de salud.</li>
+            <li>Seguimiento GPS en tiempo real y mapas interactivos.</li>
+            <li>Funciona sin conexión y se sincroniza al recuperar señal, pensado para trabajo en terreno.</li>
+            <li>Indicadores y gráficos para la gestión del servicio.</li>
+          </ul>
+          <ul class="tags"><li>React</li><li>React Native</li><li>TypeScript</li><li>WebSockets</li><li>Leaflet · Google Maps</li><li>WatermelonDB</li></ul>
+        </div>
+      </header>
+      <div class="case__panel case__panel--cora wipe">
+        <figure class="browser">
+          <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <img src="assets/img/cora-web.jpg" alt="CORA: panel web del coordinador con visitas realizadas, operaciones del día y notificaciones" loading="lazy">
+          <figcaption class="browser__cap" data-i18n="cap_cora_web">Panel web · Coordinación del día</figcaption>
+        </figure>
+        <div class="case__phones">
+          <figure class="device"><img src="assets/img/cora-inicio.jpg" alt="CORA: planificación del día de la especialista" loading="lazy"><figcaption data-i18n="cap_cora1">Planificación del día</figcaption></figure>
+          <figure class="device"><img src="assets/img/cora-visitas.jpg" alt="CORA: visitas del día" loading="lazy"><figcaption data-i18n="cap_cora2">Visitas asignadas</figcaption></figure>
+          <figure class="device"><img src="assets/img/cora-detalle.jpg" alt="CORA: detalle de la visita" loading="lazy"><figcaption data-i18n="cap_cora3">Detalle de la visita</figcaption></figure>
+          <figure class="device"><img src="assets/img/cora-mapa.jpg" alt="CORA: navegación hacia la próxima visita" loading="lazy"><figcaption data-i18n="cap_cora4">Ruta en el mapa</figcaption></figure>
+        </div>
+      </div>
+    </article>
+
+    <article class="case">
+      <header class="case__head">
+        <div class="case__title reveal">
+          <span class="label">2024 — 2026 · Ingeniería Tecnopluss · Bagrou</span>
+          <h3>attendance</h3>
+        </div>
+        <div class="case__info reveal" style="--d:.08s">
+          <p class="work__lead" data-i18n="att_lead">Control de asistencia para guardias de seguridad: marcan entrada y salida desde el celular y la empresa ve todo <em>en línea</em>.</p>
+          <ul class="work__points" data-i18n="att_points">
+            <li>App móvil para Android y iPhone: publicada en <a href="https://play.google.com/store/apps/details?id=com.bagroucontrol.app" target="_blank" rel="noopener">Google Play</a>, donde los guardias la descargan, y entregada en iPhone mediante TestFlight, la plataforma de pruebas de Apple.</li>
+            <li>Marca por reconocimiento facial y verificación de ubicación.</li>
+            <li>Panel web para supervisores: turnos, calendario, reportes en Excel y PDF, mapas de instalaciones.</li>
+            <li>Alertas automáticas por correo a trabajadores y empleador.</li>
+            <li>Preparada para la certificación de la Dirección del Trabajo (Resolución Exenta N.º 38).</li>
+          </ul>
+          <ul class="tags"><li>React Native · Expo</li><li>React</li><li>Node.js · Express</li><li>MongoDB</li><li>Azure Face API</li><li>Docker</li></ul>
+        </div>
+      </header>
+      <div class="case__panel case__panel--att wipe">
+        <figure class="browser">
+          <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <img src="assets/img/att-gestion.jpg" alt="Attendance: panel web de gestión de asistencia con entradas, salidas, atrasos y horas trabajadas" loading="lazy">
+          <figcaption class="browser__cap" data-i18n="cap_att_web">Panel web · Gestión de asistencia</figcaption>
+        </figure>
+        <figure class="browser">
+          <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <img src="assets/img/att-reportes.jpg" alt="Attendance: inicio del panel web con indicadores del día y el menú de reportes abierto" loading="lazy">
+          <figcaption class="browser__cap" data-i18n="cap_att_rep">Panel web · Indicadores del día y reportes</figcaption>
+        </figure>
+        <div class="case__phones">
+          <figure class="device"><img src="assets/img/att-jornada.jpg" alt="Attendance: jornada en curso" loading="lazy"><figcaption data-i18n="cap_att1">Jornada en curso</figcaption></figure>
+          <figure class="device"><img src="assets/img/att-facial.jpg" alt="Attendance: marcación con reconocimiento facial" loading="lazy"><figcaption data-i18n="cap_att2">Marca con reconocimiento facial</figcaption></figure>
+          <figure class="device"><img src="assets/img/att-instalaciones.jpg" alt="Attendance: mis instalaciones" loading="lazy"><figcaption data-i18n="cap_att3">Instalaciones asignadas</figcaption></figure>
+          <figure class="device"><img src="assets/img/att-planificacion.jpg" alt="Attendance: planificación de turnos" loading="lazy"><figcaption data-i18n="cap_att4">Planificación de turnos</figcaption></figure>
+        </div>
+      </div>
+    </article>
+  </section>
+
+    <footer class="footer next">
+      <span>© <span class="year">2026</span> Janis Aravena</span>
+      <a class="next__link" href="#servicios"><span data-i18n="nx">Siguiente</span>: <span data-i18n="m3">servicios</span> <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </footer>
+  </div>
+
+  <div class="view" data-view="servicios">
+<!-- ============ SERVICIOS ============ -->
+  <section class="section" id="servicios">
+    <header class="head">
+      <span class="label" data-i18n="sv_label">(03) — Servicios</span>
+      <h2 class="big" data-split="words" data-i18n="sv_title">servicios</h2>
+      <p class="head__lead reveal" data-i18n="sv_lead">Lo que puedo <em>hacer por ti</em>.</p>
+    </header>
+    <ol class="services">
+      <li class="reveal"><span class="label">(01)</span><h3 data-i18n="sv1t">aplicaciones móviles</h3><p data-i18n="sv1">Apps para Android e iPhone, con mapas, cámara, ubicación y uso sin conexión. Las publico en Google Play y las entrego en iPhone con TestFlight.</p></li>
+      <li class="reveal"><span class="label">(02)</span><h3 data-i18n="sv2t">plataformas web</h3><p data-i18n="sv2">Paneles de administración, portales para clientes y sistemas internos, con reportes en Excel y PDF.</p></li>
+      <li class="reveal"><span class="label">(03)</span><h3 data-i18n="sv3t">servidores e integraciones</h3><p data-i18n="sv3">APIs, inicio de sesión con Microsoft o Google, pagos, WhatsApp, correos automáticos y tareas programadas.</p></li>
+      <li class="reveal"><span class="label">(04)</span><h3 data-i18n="sv4t">mantenimiento y mejoras</h3><p data-i18n="sv4">Tomo sistemas que ya existen, los estabilizo y les agrego lo que hace falta sin detener la operación.</p></li>
+    </ol>
+
+    <h3 class="steps__title reveal" data-i18n="st_title">cómo trabajo</h3>
+    <ol class="steps">
+      <li class="reveal"><span class="label">(01)</span><h3 data-i18n="st1t">escucho</h3><p data-i18n="st1">Converso con quienes usarán el sistema para entender el problema real.</p></li>
+      <li class="reveal"><span class="label">(02)</span><h3 data-i18n="st2t">diseño</h3><p data-i18n="st2">Pantallas simples, primero para celular, sin palabras técnicas.</p></li>
+      <li class="reveal"><span class="label">(03)</span><h3 data-i18n="st3t">construyo</h3><p data-i18n="st3">App, panel web y servidor, con entregas cortas para revisar avances.</p></li>
+      <li class="reveal"><span class="label">(04)</span><h3 data-i18n="st4t">publico</h3><p data-i18n="st4">Pruebas, certificaciones y publicación en la nube y en las tiendas.</p></li>
+      <li class="reveal"><span class="label">(05)</span><h3 data-i18n="st5t">acompaño</h3><p data-i18n="st5">Soporte a usuarios y mejoras a partir de cómo se usa de verdad.</p></li>
+    </ol>
+  </section>
+
+    <footer class="footer next">
+      <span>© <span class="year">2026</span> Janis Aravena</span>
+      <a class="next__link" href="#trayectoria"><span data-i18n="nx">Siguiente</span>: <span data-i18n="m4">trayectoria</span> <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </footer>
+  </div>
+
+  <div class="view" data-view="trayectoria">
+<!-- ============ EXPERIENCIA ============ -->
+  <section class="section" id="trayectoria">
+    <header class="head">
+      <span class="label" data-i18n="ex_label">(04) — Trayectoria</span>
+      <h2 class="big" data-split="words" data-i18n="ex_title">trayectoria</h2>
+    </header>
+  <div class="stats">
+    <div class="stat reveal"><strong><span data-count="4">4</span>+</strong><span data-i18n="s1">años desarrollando software</span></div>
+    <div class="stat reveal"><strong data-count="6">6</strong><span data-i18n="s2">plataformas desarrolladas o lideradas</span></div>
+    <div class="stat reveal"><strong data-i18n="s3n">1.º</strong><span data-i18n="s3">lugar Proyecto Integrador Coca-Cola</span></div>
+    <div class="stat reveal"><strong data-count="2">2</strong><span data-i18n="s4">sistemas usados a diario por dos hospitales y una empresa de seguridad</span></div>
+  </div>
+
+    <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <ul>
+        <li>react</li><li><em>react native</em></li><li>typescript</li><li><em>node.js</em></li><li>next.js</li><li><em>asp.net core</em></li><li>mongodb</li><li><em>sql server</em></li><li>azure</li><li><em>docker</em></li>
+      </ul>
+      <ul>
+        <li>react</li><li><em>react native</em></li><li>typescript</li><li><em>node.js</em></li><li>next.js</li><li><em>asp.net core</em></li><li>mongodb</li><li><em>sql server</em></li><li>azure</li><li><em>docker</em></li>
+      </ul>
+    </div>
+  </div>
+
+  
+    <span class="label timeline__label reveal" data-i18n="ex_sub">Experiencia</span>
+    <ol class="timeline">
+      <li class="reveal"><span class="label">2025 — 2026</span><h3>Full Stack Developer · Freelance</h3><p>Raylex · Hospital del Salvador y Hospital Dr. Sótero del Río</p></li>
+      <li class="reveal"><span class="label">2025</span><h3>Full Stack Developer · Freelance</h3><p>Clínica Picarte</p></li>
+      <li class="reveal"><span class="label">2024 — 2026</span><h3>Full Stack Developer</h3><p data-i18n="ex_tecno">Ingeniería Tecnopluss SpA · plataformas de Bagrou</p></li>
+      <li class="reveal"><span class="label">2024</span><h3>Full Stack Developer</h3><p>The Factory Gaming</p></li>
+      <li class="reveal"><span class="label">2023 — 2024</span><h3>Full Stack Developer</h3><p data-i18n="ex_renca">Municipalidad de Renca</p></li>
+      <li class="reveal"><span class="label">2022 — 2023</span><h3>Custom Software Engineering New Associate</h3><p>Accenture · Banco Security</p></li>
+    </ol>
+
+    <div class="edu reveal">
+      <span class="label" data-i18n="edu_label">Formación</span>
+      <ul data-i18n="edu">
+        <li><span class="label">2026</span>Full Stack Java · Skillnest</li>
+        <li><span class="label">2024 — 2025</span>Desarrollo de Aplicaciones Front End · Desafío Latam</li>
+        <li><span class="label">2023 — 2024</span>Full Stack JavaScript · Generation Chile</li>
+        <li><span class="label">2021 — 2022</span>Full Stack Java · Coding Dojo</li>
+        <li><span class="label">2018 — 2021</span>Técnico de Nivel Superior en Administración de Oficinas · Fuerza Aérea de Chile</li>
+      </ul>
+    </div>
+  </section>
+
+    <footer class="footer next">
+      <span>© <span class="year">2026</span> Janis Aravena</span>
+      <a class="next__link" href="#contacto"><span data-i18n="nx">Siguiente</span>: <span data-i18n="m5">contacto</span> <svg class="ico ico--arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </footer>
+  </div>
+
+</main>
+
+<a class="wa-float" href="https://wa.me/56998044476" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.78 14.09c-.24.68-1.42 1.3-1.96 1.35-.5.05-.98.24-3.3-.69-2.79-1.1-4.56-3.96-4.7-4.14-.14-.18-1.12-1.49-1.12-2.85 0-1.35.71-2.02.96-2.29.25-.27.55-.34.73-.34l.53.01c.17 0 .4-.06.62.48.24.56.8 1.94.87 2.08.07.14.12.31.02.49-.09.18-.14.3-.28.46-.14.16-.29.36-.42.48-.14.14-.28.29-.12.57.16.27.72 1.18 1.54 1.91 1.06.94 1.95 1.24 2.23 1.38.28.14.44.12.6-.07.16-.19.69-.8.88-1.08.18-.27.37-.23.62-.14.25.09 1.6.76 1.87.89.28.14.46.21.53.32.07.12.07.66-.17 1.34Z"/></svg>
+  <span class="wa-float__label">WhatsApp</span>
+</a>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
