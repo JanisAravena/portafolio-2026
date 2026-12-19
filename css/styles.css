@@ -695,3 +695,7 @@ h1 em, h2 em, h3 em, .head__lead em, .work__lead em, .about__lead em, .daily__ti
 .contact__info dd a { text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
 .form__send { background: var(--accent); color: #fff; }
 @media (hover: hover) and (pointer: fine) { .form__send:hover { background: var(--accent-lo); } }
+
+/* Sobre mí sin foto: frase grande a la izquierda, texto a la derecha */
+.about__grid > .about__lead { margin: 0; font-size: clamp(40px, 5.6vw, 92px); line-height: .98; max-width: 11ch; }
+@media (min-width: 900px) { .about__grid { grid-template-columns: 1fr 1fr; align-items: start; } .about__grid > .about__lead { position: sticky; top: 120px; } }
